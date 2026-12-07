@@ -4,4 +4,4 @@ Concept store for a pack of six Lightroom presets. Visitors pick a preset, drop 
 
 Plain HTML, CSS and JS, no build step. Run locally with `python3 -m http.server` and open http://localhost:8000.
 
-Harmattan Presets is not a real product and checkout is a demo. Photos are from Pexels (credits in the site footer).
+Harmattan Presets is not a real product and checkout is a demo. Photos are from Pexels.

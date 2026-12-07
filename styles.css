@@ -108,3 +108,4 @@ dialog p{color:var(--muted);margin:10px 0 22px}
  .faq summary{font-size:19px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (max-width:400px){.nav{gap:10px;padding-left:14px;padding-right:14px}.brand{font-size:18px;gap:8px}.brand svg{width:24px;height:24px}.nav-cta{padding:8px 12px;font-size:14px}}
