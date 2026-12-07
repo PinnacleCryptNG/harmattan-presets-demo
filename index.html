@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harmattan Presets: try the look on your own photo</title>
+<meta name="description" content="Six Lightroom presets shot and graded in Lagos. Drop in your own photo and drag to compare before you buy.">
+<meta property="og:title" content="Harmattan Presets: try it on your photo first">
+<meta property="og:description" content="Six Lightroom presets graded in Lagos. Test them on your own photo before you pay.">
+<meta property="og:image" content="https://harmattan-presets-demo.vercel.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="haze" aria-hidden="true"></div>
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Harmattan Presets home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 19c4-2 7 2 11 0s7 2 11 0M5 14c4-2 7 2 11 0s7 2 11 0" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    Harmattan
+  </a>
+  <nav><a href="#try">Try it</a><a href="#pack">What you get</a><a href="#faq">Questions</a></nav>
+  <a class="nav-cta" href="#buy">Get the pack · $12</a>
+</header>
+
+<main id="top">
+  <section class="intro">
+    <h1>See it on <em>your</em> photo before you pay.</h1>
+    <p>Six Lightroom presets graded in Lagos, from the dusty gold of December to blue lagoon evenings. Pick one below, then drag across the picture.</p>
+  </section>
+
+  <section class="studio" id="try">
+    <div class="viewer" id="viewer">
+      <canvas id="after" aria-label="Photo with the preset applied"></canvas>
+      <div class="before" id="before"><canvas id="orig" aria-hidden="true"></canvas></div>
+      <div class="handle" id="handle" aria-hidden="true"><span></span></div>
+      <span class="tag l">Before</span><span class="tag r" id="tagName">Harmattan</span>
+      <input class="range" id="range" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+      <p class="busy" id="busy">Grading…</p>
+    </div>
+    <div class="controls">
+      <h2>Presets</h2>
+      <div class="presets" id="presets" role="radiogroup" aria-label="Choose a preset"></div>
+      <h2>Photo</h2>
+      <div class="photos" id="photos"></div>
+      <label class="upload">
+        <input type="file" id="file" accept="image/*">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v4h16v-4"/></svg>
+        <span><b>Use my own photo</b><small>It stays on your device. Nothing is uploaded.</small></span>
+      </label>
+    </div>
+  </section>
+
+  <section class="pack" id="pack">
+    <h2>What's in the pack</h2>
+    <ol class="list" id="list"></ol>
+  </section>
+
+  <section class="buy" id="buy">
+    <div>
+      <h2>Six presets, <em>$12</em>.</h2>
+      <p>Or ₦15,000. Works in the free Lightroom app on iPhone and Android, and in Lightroom Classic on a computer. One payment, yours forever, with a short video on how to install.</p>
+    </div>
+    <div class="buy-box">
+      <ul><li>6 mobile presets (.dng)</li><li>6 desktop presets (.xmp)</li><li>3-minute install video</li><li>Free updates when we add looks</li></ul>
+      <button class="btn" id="buyBtn" type="button">Get the pack</button>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2>Questions</h2>
+    <details><summary>Do I need to pay for Lightroom?</summary><p>No. The free Lightroom mobile app opens .dng presets. You only need a subscription for the desktop version.</p></details>
+    <details><summary>Will it look exactly like the preview?</summary><p>Very close. The preview runs in your browser, so it is a simplified version of the real grade. Every photo is different, so each preset has one slider worth nudging: exposure.</p></details>
+    <details><summary>Does it work on darker skin?</summary><p>That is why we made it. Every look was tested on Nigerian skin tones first, so nobody turns grey or orange.</p></details>
+    <details><summary>Can I get a refund?</summary><p>Yes, within 7 days, no questions. You tried it on your own photo, so we don't expect many.</p></details>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="brand-foot">Harmattan Presets</p>
+  <p class="concept">A concept store. Harmattan Presets is not a real product and nothing is sold here. Designed and built by <a href="https://pinnaclecrypt.vercel.app">PinnacleCrypt</a> with AI.</p>
+  <details><summary>Photo credits</summary><p>Sample photos from Pexels: portrait by Paul Uchechukwu, red dress by Paul Uchechukwu, ankara by josh_dago__, Lagos street by Oluka Levi, lagoon by Fawaz Onakoya, forest portrait by LekePOV.</p></details>
+</footer>
+<dialog id="dlg"><h3>This is a demo store</h3><p>On a real store this button opens checkout (Paystack, Selar or Gumroad) and emails the files right after payment.</p><form method="dialog"><button class="btn">Got it</button></form></dialog>
+<script src="/app.js"></script>
+</body>
+</html>
