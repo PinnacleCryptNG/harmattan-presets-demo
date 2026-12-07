@@ -2,7 +2,7 @@ const PRESETS=[
  {id:'harmattan',name:'Harmattan',desc:'Dusty gold haze, soft shadows. The December look.',p:{ev:.08,temp:.55,tint:-.08,con:-.1,sat:-.15,fade:.08,sh:[.03,.012,-.02],hi:[.05,.03,-.035],vig:.25,grain:.025}},
  {id:'lagoon',name:'Lagoon',desc:'Cool teal water, warm skin. For evenings by the water.',p:{ev:0,temp:-.25,tint:-.1,con:.08,sat:.02,fade:.05,sh:[-.035,.02,.045],hi:[.04,.02,-.01],vig:.2,grain:.015}},
  {id:'owambe',name:'Owambe',desc:'Rich colour that keeps aso-ebi loud and skin glowing.',p:{ev:.05,temp:.18,tint:0,con:.16,sat:.28,fade:0,sh:[.01,0,.01],hi:[.03,.012,-.012],vig:.18,grain:0}},
- {id:'yaba',name:'Film Yaba',desc:'Faded, green-lifted shadows, light grain. Like a 2003 disposable.',p:{ev:.02,temp:.1,tint:-.04,con:.06,sat:-.12,fade:.13,sh:[0,.03,.02],hi:[.045,.022,-.01],vig:.28,grain:.06}},
+ {id:'yaba',name:'Film 2003',desc:'Faded, green-lifted shadows, light grain. Like a 2003 disposable.',p:{ev:.02,temp:.1,tint:-.04,con:.06,sat:-.12,fade:.13,sh:[0,.03,.02],hi:[.045,.022,-.01],vig:.28,grain:.06}},
  {id:'eko',name:'Eko Night',desc:'Deep blue shadows, amber lights. For city photos after dark.',p:{ev:-.08,temp:-.35,tint:.12,con:.2,sat:.04,fade:.04,sh:[-.02,0,.065],hi:[.07,.025,-.03],vig:.35,grain:.02}},
  {id:'sunday',name:'Sunday Mono',desc:'Black and white with warm paper tones. For portraits.',p:{ev:.03,temp:0,tint:0,con:.24,sat:-1,fade:.06,sh:[0,0,0],hi:[.03,.018,0],vig:.22,grain:.04}}
 ];
